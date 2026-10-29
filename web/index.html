@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gefina</title>
 </head>
+
 <body>
     <div></div>
 
@@ -17,9 +19,89 @@
 
         const root = ReactDOM.createRoot(container);
 
-        const title = <h1>React Course</h1>;
+        const invoices = [
+            {
+                id: 1,
+                amount: 125039,
+                status: 'pending',
+                issueDate: '2026-10-07',
+                dueDate: '2026-11-05',
+                customer: {
+                    id: 1,
+                    name: 'Construtora Meridiano',
+                    email: 'contato@meridiano.com.br'
+                }
+            },
+            {
+                id: 2,
+                amount: 15340,
+                status: 'paid',
+                issueDate: '2026-09-03',
+                dueDate: '2026-10-05',
+                customer: {
+                    id: 2,
+                    name: 'Gráfica Nova',
+                    email: 'nova@grafica.com.br'
+                }
+            },
+            {
+                id: 3,
+                amount: 4504899,
+                status: 'paid',
+                issueDate: '2026-09-01',
+                dueDate: '2026-10-01',
+                customer: {
+                    id: 3,
+                    name: 'Todos por Um',
+                    email: 'comercial@todosporum.com'
+                }
+            }
+        ];
 
-        root.render(title);
+        const Title = () => {
+            return <h1>Faturas</h1>;
+        };
+
+        const TableRow = (props) => {
+            return <tr>
+                <td>{props.data.customer.name}</td>
+                <td>{props.data.amount}</td>
+                <td>{props.data.issueDate}</td>
+                <td>{props.data.dueDate}</td>
+                <td>{props.data.status}</td>
+            </tr>;
+        }
+
+        const Table = () => {
+            return <table>
+                <thead>
+
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Valor</th>
+                        <th>Emissão</th>
+                        <th>Vencimento</th>
+                        <th>Situação</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                    {invoices.map((invoice) => {
+                        return <TableRow data={invoice}/>
+                    })}
+                </tbody>
+            </table>
+        };
+
+        const app = () => {
+            return <>
+                <Title/>
+                <Table/>
+                </>;
+        }
+
+        root.render(<App/>);
     </script>
 </body>
+
 </html>
