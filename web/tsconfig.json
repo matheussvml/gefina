@@ -3,7 +3,7 @@
         "target": "esnext",
         "lib": ["ESNext", "DOM"],
         "module": "esnext",
-        "moduleResolution":"bundler",
+        "moduleResolution": "bundler",
         "jsx": "react-jsx",
         "strict": true,
         "erasableSyntaxOnly": true,

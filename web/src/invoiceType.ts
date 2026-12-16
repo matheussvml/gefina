@@ -1,9 +1,9 @@
 export type InvoiceStatus = 'paid' | 'pending';
 
-interface Customer{
-    id: number;
-    name: string;
-    email: string;
+interface Customer {
+  id: number;
+  name: string;
+  email: string;
 }
 
 export interface Invoice {

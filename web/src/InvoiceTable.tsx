@@ -1,5 +1,6 @@
-import InvoiceRow from "./InvoiceRow.tsx"
-import { Invoice } from "./invoiceType.ts"
+import { Invoice } from './invoiceType.ts';
+
+import InvoiceRow from './InvoiceRow.tsx';
 
 interface InvoiceTableProps {
     datas: Invoice[];
@@ -8,7 +9,6 @@ interface InvoiceTableProps {
 export default function InvoiceTable(props: InvoiceTableProps) {
     return <table>
         <thead>
-
             <tr>
                 <th>Cliente</th>
                 <th>Valor</th>
@@ -16,12 +16,12 @@ export default function InvoiceTable(props: InvoiceTableProps) {
                 <th>Vencimento</th>
                 <th>Situação</th>
             </tr>
-
         </thead>
         <tbody>
             {props.datas.map((invoice) => <InvoiceRow
                 key={invoice.id}
-                data={invoice} />)}
+                data={invoice}
+            />)}
         </tbody>
-    </table>
+    </table>;
 };

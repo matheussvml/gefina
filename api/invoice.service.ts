@@ -21,7 +21,7 @@ const invoices: Invoice[] = [
     issueDate: '07-10-2026',
     dueDate: '05-11-2026',
     customer: {
-      id: 1,
+      id: 2,
       name: 'Construtora Meridiano',
       email: 'contato@meridiano.com.br'
     }
@@ -33,9 +33,9 @@ const invoices: Invoice[] = [
     issueDate: '03-09-2026',
     dueDate: '05-10-2026',
     customer: {
-      id: 2,
+      id: 1,
       name: 'Gráfica Nova',
-      email: 'nova@grafica.com.br'
+      email: 'grafica@nova.com.br'
     }
   },
   {

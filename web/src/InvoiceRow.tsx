@@ -1,5 +1,6 @@
-import { Invoice } from "./invoiceType.ts";
-import { statusLabel } from "./utils.ts";
+import { Invoice } from './invoiceType.ts';
+
+import { statusLabel } from './utils.ts';
 
 interface InvoiceRowProps {
     data: Invoice;
