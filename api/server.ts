@@ -1,6 +1,6 @@
 import express from 'express';
 
-import InvoiceRouter from './invoice.route.ts';
+import InvoiceRouter from './routes/invoice.route.ts';
 
 import { join } from 'node:path';
 
